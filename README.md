@@ -1,5 +1,8 @@
 # Smart Marks - Smart Bookmark App
 
+## 🌐 Live URL
+**[https://smartbookmark-gamma.vercel.app](https://smartbookmark-gamma.vercel.app)**
+
 A simple, powerful, and real-time bookmark manager built for the Screening Task.
 
 ## Features
